@@ -4,20 +4,23 @@
                 new clovek("Zerik", "Humr",76),
                 new clovek("Marty", "Ryba",50),
                 new clovek("Nazar", "Pitsur",26),
-                new clovek("David", "Ryba",100),
-                new clovek("Zerik", "Humr",99),
-                new clovek("Marty", "Ryba",17),
-                new clovek("Nazar", "Pitsur",2),
+                new clovek("kratej", "sparta",100),
+                new clovek("kikin", "maly",99),
+                new clovek("krzstof", "smrdi",17),
+                new clovek("Nazar", "ukrajinec",2),
 
         };
      System.out.println("Pred");
      for (int i = 0; i < lide.length; i++)
          System.out.println(lide[i]);
 
-     for (int j = 0; j < lide.length-1; j++) {
+     boolean potrebaprohodit = true;
+     while (potrebaprohodit == true){
+          potrebaprohodit = false;
      for (int i = 0; i < lide.length -1; i++) {
          if (lide[i].vek > lide[i + 1].vek) {
              prohod(lide, i, i + 1);
+             potrebaprohodit = true;
          }
      }
      }
